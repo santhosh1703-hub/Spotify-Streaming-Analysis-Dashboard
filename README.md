@@ -53,4 +53,4 @@ Created an interactive Power BI dashboard with Year, Country, Plan and Genre fil
 Power BI | Data Analysis | Data Visualization | Dashboard Development
 
 ## Dashboard Preview
-![Streaming Analytics Dashboard](Spotify Dashboard.png)
+![Streaming Analytics Dashboard](Spotify Dasboard.png)
